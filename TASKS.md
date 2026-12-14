@@ -43,3 +43,9 @@ Validation: source reviewed; build and browser tests not executed. No production
 - Added localized keyboard skip link and focusable main landmark; mobile header now occupies normal document flow to avoid overlapping hero content, with wrapping navigation and 44px language targets.
 - Read back both files: 6/6 static assertions passed. No browser, dependency install, Next build or unit test execution in this pass. Visual behavior still needs real viewport checks.
 - Next: run existing unit tests and production build in an available runtime; check 320px/mobile and keyboard navigation. Replace temporary SVG with approved photography when available. Keep booking preview and staff access fail-closed. No deployment or merge.
+
+## Eighth pass — 2026-12-14
+- Created a self-contained offline HTML reconstruction of the current public page for owner review (delivered separately, not a Next.js export). Uses equivalent localized copy, responsive styling and simplified SVG artwork; no booking submission or external requests.
+- Chromium/Playwright executed on the reconstructed HTML at 320, 390 and 1440px: language switching, horizontal overflow, first keyboard focus, date and ten-person selection, and absence of JS errors passed at all three widths. Screenshots captured. Browser file navigation blocked by environment; used set_content instead.
+- Actual Next.js build remains blocked: next executable missing, offline npm cache lacks dependencies, GitHub DNS unavailable in local runtime. No actual Next.js browser or staff route tests claimed. No production changes.
+- Next: obtain approved photography and a runtime with dependencies, run actual npm test/build and browser checks; keep booking and staff fail-closed. No deployment or merge.
