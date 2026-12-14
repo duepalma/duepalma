@@ -66,3 +66,8 @@ Validation: source reviewed; build and browser tests not executed. No production
 - Added exhaustive valid party-size/capacity matrix (110 combinations). Executed locally reproduced domain source and test files with Node 22.16: 16/16 tests passed, including staff policy and Palma date boundaries. Read back committed reservation test.
 - GitHub clone still blocked by DNS in local runtime; npm cache has no Next.js package. Actual Next build/browser preview not executed. No new visual preview, deployment or external costs.
 - Next: actual build and browser tests when dependencies become available; otherwise improve independent accessibility and validation. Keep staff and booking fail-closed.
+
+## Twelfth pass — 2026-12-14
+- Reviewed project brief, public page, CSS, reservation component and domain tests; branch 39 commits ahead of main before changes.
+- Added localized invalid/past-date feedback, aria-invalid and conditional error description. Five isolated JavaScript date-state checks passed; React/browser integration not tested.
+- Next: actual Next.js build and browser preview remain blocked by previously documented missing dependencies; verify date error behavior and language switching in browser when available. No deployment, payments or merge.
