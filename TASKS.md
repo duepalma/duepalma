@@ -49,3 +49,9 @@ Validation: source reviewed; build and browser tests not executed. No production
 - Chromium/Playwright executed on the reconstructed HTML at 320, 390 and 1440px: language switching, horizontal overflow, first keyboard focus, date and ten-person selection, and absence of JS errors passed at all three widths. Screenshots captured. Browser file navigation blocked by environment; used set_content instead.
 - Actual Next.js build remains blocked: next executable missing, offline npm cache lacks dependencies, GitHub DNS unavailable in local runtime. No actual Next.js browser or staff route tests claimed. No production changes.
 - Next: obtain approved photography and a runtime with dependencies, run actual npm test/build and browser checks; keep booking and staff fail-closed. No deployment or merge.
+
+## Ninth pass — 2026-12-14
+- Reviewed project brief, current public components and staff policy; branch was 31 commits ahead of main before this pass. Prior offline preview and browser checks are recorded above.
+- Persist explicit language selection in browser localStorage only; default remains English, invalid stored values ignored, unavailable storage handled without blocking navigation. No personal data or network requests added.
+- Read back committed source and checked language allowlist against six values in JavaScript. Actual React hydration, storage failure and reload behavior still require browser tests on the Next.js application. No build or deployment in this pass.
+- Next: actual Next.js build and browser checks when dependencies available; verify language persistence and blocked storage. Approved photography/menu and production infrastructure remain outstanding.
