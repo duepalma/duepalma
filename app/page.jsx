@@ -1,5 +1,6 @@
 'use client';
 import {useState,useEffect} from 'react';
+import ReservationPreview from './ReservationPreview';
 const copy={
  en:{hero:'An evening for ten.',intro:'Handmade pasta. An intimate table. A different kind of evening in Palma.',discover:'Discover DUE',concept:'Made by hand.',description:'A small menu, fresh pasta and time to enjoy it.',menu:'Menu',menuIntro:'A small selection, shaped by the season and our kitchen.',courses:['Starters','Handmade pasta','Desserts'],menuNote:'Our current dishes will be announced here.',reserve:'Reservations',closed:'Reservations are not open online yet.',nav:'Main navigation',language:'Language'},
  de:{hero:'Ein Abend für zehn.',intro:'Handgemachte Pasta. Ein intimer Ort. Ein besonderer Abend in Palma.',discover:'DUE entdecken',concept:'Von Hand gemacht.',description:'Eine kleine Karte, frische Pasta und Zeit zum Genießen.',menu:'Speisekarte',menuIntro:'Eine kleine Auswahl, geprägt von der Saison und unserer Küche.',courses:['Vorspeisen','Handgemachte Pasta','Desserts'],menuNote:'Unsere aktuellen Gerichte werden hier bekannt gegeben.',reserve:'Reservieren',closed:'Online-Reservierungen sind noch nicht verfügbar.',nav:'Hauptnavigation',language:'Sprache'},
@@ -16,5 +17,5 @@ export default function Home(){
  <main id="home"><section className="hero"><div className="intro"><p className="eyebrow">PALMA · MALLORCA</p><h1>{t.hero}</h1><p>{t.intro}</p><a className="link" href="#concept">{t.discover} ↓</a></div></section>
  <section id="concept" className="concept"><p className="eyebrow">DUE / 01</p><h2>{t.concept}</h2><p>{t.description}</p><a className="link" href="#menu">{t.menu}</a></section>
  <section id="menu" className="menu-section"><p className="eyebrow">DUE / 02</p><h2>{t.menu}</h2><p>{t.menuIntro}</p><ol className="courses">{t.courses.map((course,i)=><li key={i}><span aria-hidden="true">0{i+1}</span><h3>{course}</h3></li>)}</ol><p>{t.menuNote}</p><a className="link" href="#reservations">{t.reserve}</a></section>
- <section id="reservations" className="concept"><p className="eyebrow">DUE / 03</p><h2>{t.reserve}</h2><p>{t.closed}</p></section></main><footer>DUE · PALMA DE MALLORCA</footer></>
+ <section id="reservations" className="concept"><p className="eyebrow">DUE / 03</p><h2>{t.reserve}</h2><p>{t.closed}</p><ReservationPreview lang={lang}/></section></main><footer>DUE · PALMA DE MALLORCA</footer></>
 }
