@@ -55,3 +55,8 @@ Validation: source reviewed; build and browser tests not executed. No production
 - Persist explicit language selection in browser localStorage only; default remains English, invalid stored values ignored, unavailable storage handled without blocking navigation. No personal data or network requests added.
 - Read back committed source and checked language allowlist against six values in JavaScript. Actual React hydration, storage failure and reload behavior still require browser tests on the Next.js application. No build or deployment in this pass.
 - Next: actual Next.js build and browser checks when dependencies available; verify language persistence and blocked storage. Approved photography/menu and production infrastructure remain outstanding.
+
+## Tenth pass — 2026-12-14
+- Reviewed project brief, public page, reservation and staff modules; branch was 33 commits ahead of main. Extracted Palma calendar date helper and refresh minimum date every 30 seconds and on window focus, with effect cleanup. No booking submission enabled.
+- Four reproduced JavaScript timezone boundary checks passed (winter and summer midnight); added corresponding Node tests, not executed via npm. Read back updated component. Actual Next build/browser tests remain outstanding; no new visual preview or deployment in this pass.
+- Next: actual dependency installation/build and browser checks when runtime permits; otherwise continue independent accessibility and test work. Verify midnight rollover and language persistence in real browser. No merge or paid services.
