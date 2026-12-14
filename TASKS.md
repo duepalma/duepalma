@@ -22,3 +22,8 @@ Validation: source reviewed; build and browser tests not executed. No production
 - Added pure nightly capacity logic, confirmed/cancelled status handling, strict date and guest validation, and five unit tests. Local Node execution of reproduced source: 5 passed, 0 failed. GitHub files read back; full Next build not run.
 - Added npm test script. No public booking endpoint or real bookings enabled.
 - Next: build localized reservation UI in explicit preview mode; no customer data collection. Define opening days, booking times and cancellation policy only after owner approval. Production requires atomic persistent capacity enforcement and staff authentication; pure functions alone do not prevent concurrent overbooking.
+
+## Fourth pass — 2026-12-14
+- [x] Localized reservation preview with date and 1–10 guests, Palma-local minimum date, accessible live selection summary and responsive controls. Explicitly no real availability, submission, persistence or personal data collection.
+- Read back committed files; six static checks passed (integration, languages, no submission/storage, capacity constant, mobile CSS, timezone). Browser/build not executed. Default party size two is a preview-only choice.
+- Next: design atomic database schema and booking transaction, with tests and no external provisioning; then staff authentication architecture. Keep preview non-bookable until opening rules, persistence, authentication and owner approval are ready.
