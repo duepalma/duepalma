@@ -60,3 +60,9 @@ Validation: source reviewed; build and browser tests not executed. No production
 - Reviewed project brief, public page, reservation and staff modules; branch was 33 commits ahead of main. Extracted Palma calendar date helper and refresh minimum date every 30 seconds and on window focus, with effect cleanup. No booking submission enabled.
 - Four reproduced JavaScript timezone boundary checks passed (winter and summer midnight); added corresponding Node tests, not executed via npm. Read back updated component. Actual Next build/browser tests remain outstanding; no new visual preview or deployment in this pass.
 - Next: actual dependency installation/build and browser checks when runtime permits; otherwise continue independent accessibility and test work. Verify midnight rollover and language persistence in real browser. No merge or paid services.
+
+## Eleventh pass — 2026-12-14
+- Reviewed project brief, public page, reservation UI, CSS and all three domain modules and tests; branch was 37 commits ahead of main.
+- Added exhaustive valid party-size/capacity matrix (110 combinations). Executed locally reproduced domain source and test files with Node 22.16: 16/16 tests passed, including staff policy and Palma date boundaries. Read back committed reservation test.
+- GitHub clone still blocked by DNS in local runtime; npm cache has no Next.js package. Actual Next build/browser preview not executed. No new visual preview, deployment or external costs.
+- Next: actual build and browser tests when dependencies become available; otherwise improve independent accessibility and validation. Keep staff and booking fail-closed.
