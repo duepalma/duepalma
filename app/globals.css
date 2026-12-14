@@ -25,3 +25,14 @@
 .languages button{min-width:44px;min-height:44px}
 @media(max-width:760px){header{position:relative;background:#090809;padding:16px clamp(12px,4vw,24px);grid-template-columns:minmax(0,1fr) auto}.site-nav{flex-wrap:wrap;justify-content:center;column-gap:18px}.site-nav a{text-align:center}.hero{min-height:calc(100svh - 120px);background-position:center top}.intro{padding-top:clamp(210px,65vw,420px);padding-bottom:48px}.intro h1{font-size:clamp(38px,9vw,64px)}}
 @media(prefers-reduced-motion:reduce){.intro{animation:none}}
+
+/* Cinematic opening: finite motion, no external media or script dependency. */
+.hero{background-image:none}
+.hero:before{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;background:#090809 url('/images/pasta-study.svg') center 8% / min(100%,1100px) auto no-repeat;animation:due-spotlight 3.2s cubic-bezier(.2,.65,.25,1) both;transform-origin:50% 30%}
+.hero:after{z-index:-1;pointer-events:none}
+.hero .intro{animation:appear 1.6s .45s ease both}
+#concept{background:radial-gradient(ellipse at 50% 0%,#381923,#160e12 70%)}
+#reservations{background:radial-gradient(ellipse at 50% 0%,#381923,#10090d 75%)}
+@keyframes due-spotlight{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+@media(max-width:600px){.hero:before{background-size:150% auto;background-position:center top}}
+@media(prefers-reduced-motion:reduce){.hero:before,.hero .intro{animation:none;opacity:1;transform:none}}
