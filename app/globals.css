@@ -16,3 +16,12 @@
 @media(max-width:760px){header{display:grid;grid-template-columns:1fr auto;gap:12px;padding:20px 24px}.languages{grid-column:2;grid-row:1}.site-nav{grid-column:1/-1;justify-content:space-between;gap:8px}.site-nav a{letter-spacing:.04em;min-height:44px}.hero{background-position:center 25%}.intro{padding-top:52vh}}
 
 .reservation-preview{max-width:620px;margin:40px auto 0;padding:clamp(20px,5vw,40px);border:1px solid #55363e;background:#100c0e;color-scheme:dark;text-align:left}.reservation-preview .eyebrow{line-height:1.6;color:#d4aeb5}.reservation-fields{display:grid;grid-template-columns:2fr 1fr;gap:16px;margin:24px 0}.reservation-fields label{display:grid;gap:10px;font:13px Arial,sans-serif;color:#eee6db;min-width:0}.reservation-fields input,.reservation-fields select{width:100%;min-width:0;min-height:48px;background:#090809;border:1px solid #79545d;color:#eee6db;padding:10px;font:16px Arial,sans-serif;border-radius:0}.reservation-fields input:focus-visible,.reservation-fields select:focus-visible{outline:2px solid #e6c88b;outline-offset:3px}.reservation-summary{border-top:1px solid #55363e;padding-top:12px}.reservation-summary strong{font-weight:400;font-size:22px}.reservation-note{font:12px/1.6 Arial,sans-serif}@media(max-width:420px){.reservation-fields{grid-template-columns:1fr}}
+
+/* Keyboard access and narrow-screen layout */
+.skip-link{position:fixed;top:12px;left:12px;z-index:10;padding:14px 20px;background:#eee6db;color:#090809;font:14px Arial,sans-serif;transform:translateY(-200%)}
+.skip-link:focus{transform:translateY(0)}
+#home:focus{outline:none}
+.site-nav a{display:flex;align-items:center;min-height:44px}
+.languages button{min-width:44px;min-height:44px}
+@media(max-width:760px){header{position:relative;background:#090809;padding:16px clamp(12px,4vw,24px);grid-template-columns:minmax(0,1fr) auto}.site-nav{flex-wrap:wrap;justify-content:center;column-gap:18px}.site-nav a{text-align:center}.hero{min-height:calc(100svh - 120px);background-position:center top}.intro{padding-top:clamp(210px,65vw,420px);padding-bottom:48px}.intro h1{font-size:clamp(38px,9vw,64px)}}
+@media(prefers-reduced-motion:reduce){.intro{animation:none}}
