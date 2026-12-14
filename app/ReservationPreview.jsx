@@ -2,6 +2,8 @@
 import {useState,useEffect} from 'react';
 import {EVENING_CAPACITY,validDate} from '../lib/reservations.mjs';
 
+import {palmaDate} from '../lib/palma-date.mjs';
+
 const labels={
  en:{preview:'Reservation preview — bookings are not open',date:'Preferred date',guests:'Guests',choose:'Choose a date',summary:'Your selection (not a booking)',note:'No availability is checked and no data is sent or saved.'},
  de:{preview:'Reservierungsvorschau — Buchungen noch nicht möglich',date:'Wunschdatum',guests:'Gäste',choose:'Datum auswählen',summary:'Deine Auswahl (keine Buchung)',note:'Es wird keine Verfügbarkeit geprüft. Keine Daten werden gesendet oder gespeichert.'},
@@ -13,9 +15,11 @@ export default function ReservationPreview({lang}){
  const [guests,setGuests]=useState(2);
  const [today,setToday]=useState('');
  useEffect(()=>{
-  const parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
-  const get=type=>parts.find(p=>p.type===type).value;
-  setToday(get('year')+'-'+get('month')+'-'+get('day'));
+  const refresh=()=>setToday(palmaDate());
+  refresh();
+  const timer=setInterval(refresh,30000);
+  window.addEventListener('focus',refresh);
+  return ()=>{clearInterval(timer);window.removeEventListener('focus',refresh)};
  },[]);
  const selected=validDate(date)&&today&&date>=today;
  const formatted=selected?new Intl.DateTimeFormat(lang,{dateStyle:'long',timeZone:'UTC'}).format(new Date(date+'T00:00:00Z')):t.choose;
