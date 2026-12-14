@@ -8,13 +8,15 @@ const copy={
 };
 export default function Home(){
  const [lang,setLang]=useState('en');
+ useEffect(()=>{try{const saved=localStorage.getItem('due-language');if(Object.hasOwn(copy,saved))setLang(saved)}catch{}},[]);
+ function chooseLanguage(value){setLang(value);try{localStorage.setItem('due-language',value)}catch{}}
  useEffect(()=>{document.documentElement.lang=lang},[lang]);
  const t=copy[lang];
  return <>
  <a className="skip-link" href="#home">{t.skip}</a>
  <header><a className="brand" href="#home">DUE<span>PALMA</span></a>
  <nav className="site-nav" aria-label={t.nav}><a href="#concept">{t.discover}</a><a href="#menu">{t.menu}</a><a href="#reservations">{t.reserve}</a></nav>
- <nav className="languages" aria-label={t.language}>{Object.keys(copy).map(l=><button key={l} lang={l} aria-pressed={lang===l} onClick={()=>setLang(l)}>{l.toUpperCase()}</button>)}</nav></header>
+ <nav className="languages" aria-label={t.language}>{Object.keys(copy).map(l=><button key={l} lang={l} aria-pressed={lang===l} onClick={()=>chooseLanguage(l)}>{l.toUpperCase()}</button>)}</nav></header>
  <main id="home" tabIndex={-1}><section className="hero"><div className="intro"><p className="eyebrow">PALMA · MALLORCA</p><h1>{t.hero}</h1><p>{t.intro}</p><a className="link" href="#concept">{t.discover} ↓</a></div></section>
  <section id="concept" className="concept"><p className="eyebrow">DUE / 01</p><h2>{t.concept}</h2><p>{t.description}</p><a className="link" href="#menu">{t.menu}</a></section>
  <section id="menu" className="menu-section"><p className="eyebrow">DUE / 02</p><h2>{t.menu}</h2><p>{t.menuIntro}</p><ol className="courses">{t.courses.map((course,i)=><li key={i}><span aria-hidden="true">0{i+1}</span><h3>{course}</h3></li>)}</ol><p>{t.menuNote}</p><a className="link" href="#reservations">{t.reserve}</a></section>
