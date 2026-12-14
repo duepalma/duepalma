@@ -71,3 +71,8 @@ Validation: source reviewed; build and browser tests not executed. No production
 - Reviewed project brief, public page, CSS, reservation component and domain tests; branch 39 commits ahead of main before changes.
 - Added localized invalid/past-date feedback, aria-invalid and conditional error description. Five isolated JavaScript date-state checks passed; React/browser integration not tested.
 - Next: actual Next.js build and browser preview remain blocked by previously documented missing dependencies; verify date error behavior and language switching in browser when available. No deployment, payments or merge.
+
+## Thirteenth pass — 2026-12-14
+- Reviewed project brief, public page, layout, reservation component, CSS and branch comparison (41 commits ahead before changes). Added finite cinematic spotlight/zoom entrance and delayed typography, Bordeaux gradients and reduced-motion override. Read back CSS; four source markers verified. Commit 9c35016a63d351efba49e4b4935b2ea0087fde65.
+- Separately revised the owner's standalone cinematic HTML concept: correct English document language, 1–10 guest selection, reduced-motion fallback. Chromium checks at 320, 390, 1440px: no horizontal overflow or JS errors; demo form confirms no booking. This is not a Next.js export; illustrative pasta and example menu/times remain provisional. Browser tests used set_content.
+- npm registry DNS still fails (EAI_AGAIN); no actual Next.js build or browser test. No paid media generated. Next: integrate scroll-driven scenes progressively, verify actual build when dependencies available, and replace illustration only with approved assets. No deployment, payments or merge.
