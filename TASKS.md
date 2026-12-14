@@ -84,3 +84,8 @@ Validation: source reviewed; build and browser tests not executed. No production
 ## Fifteenth pass — 2026-12-14
 - Reviewed project brief, README, page/layout, CSS, package and branch head. Added decorative CSS velvet panels behind concept text, scroll-linked where supported, open by default elsewhere and for reduced motion. No pointer interception or text overlay. Commit 1c773e7a49c945c138127f5f55a6cab9f2d17a5b.
 - CSS read-back exact suffix check: passed. No actual build or browser test in this pass; iPhone behavior unverified. CSS illustration is not real velvet footage. Next: test actual app in browser, integrate approved media, and verify fallback on Safari. No deployment, payments or merge.
+
+## 2026-12-15 — reservation calendar privacy
+- Reviewed project brief, backlog, latest three commits, booking validation, payment policy, extras, table allocation and calendar source. Existing extras preview commits verified.
+- Removed guest names and individual table identifiers from calendar output (ea4d3d7); added four regression tests (77f2a923). Read-back verified; tests not executed in this pass.
+- Calendar remains an isolated serializer, not a deployed feed. Next: execute unit tests, use UTC event timestamps or valid VTIMEZONE, implement revocable token storage and authenticated endpoint only after infrastructure approval. Pending holds, atomic confirmation, persistent phone/extras and concurrent database tests remain open. No design change, deployment or payment.
