@@ -80,3 +80,7 @@ Validation: source reviewed; build and browser tests not executed. No production
 ## Fourteenth pass — 2026-12-14
 - Reviewed project brief, README, page/layout, CSS, package and latest commit. Added continuous Bordeaux canvas, removed decorative borders, progressive scroll-linked heading motion with reduced-motion guard. Commit 461ff3e7a05204da594613f0323db8fab33c9cc2.
 - Read-back CSS suffix verification: passed. Actual browser/build not executed in this pass. Existing standalone preview is not a Next.js export. Next: verify gradients and iPhone Safari behavior in actual runtime; integrate approved media and curtain with fail-open fallback. No deployment, payments or merge.
+
+## Fifteenth pass — 2026-12-14
+- Reviewed project brief, README, page/layout, CSS, package and branch head. Added decorative CSS velvet panels behind concept text, scroll-linked where supported, open by default elsewhere and for reduced motion. No pointer interception or text overlay. Commit 1c773e7a49c945c138127f5f55a6cab9f2d17a5b.
+- CSS read-back exact suffix check: passed. No actual build or browser test in this pass; iPhone behavior unverified. CSS illustration is not real velvet footage. Next: test actual app in browser, integrate approved media, and verify fallback on Safari. No deployment, payments or merge.
