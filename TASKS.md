@@ -33,3 +33,8 @@ Validation: source reviewed; build and browser tests not executed. No production
 - Added rollback-only SQL integration test for capacity, failed booking rollback, cancellation and seat reuse. Read back both SQL files. PostgreSQL executable unavailable locally; SQL tests and concurrent-session tests NOT executed.
 - Before production: restrict direct table writes, establish least-privilege server role and authenticated staff authorization, test concurrent requests and retries/idempotency, approve opening rules and privacy/retention. The seat allocation constraint alone does not ensure reservation metadata consistency if privileged writers bypass functions.
 - Next: staff authentication architecture and fail-closed server-side access; keep public preview non-bookable. No deployment or merge.
+
+## Sixth pass — 2026-12-14
+- Added server-rendered /staff route, fail-closed identity resolver and staff policy, six unit test cases, and security integration checklist. Read back route and policy from GitHub. No provider, customer data or mutation endpoints; all visitors denied by design.
+- Tests authored but not executed in this pass; Next build and browser checks remain outstanding. Staff role is a proposed server-controlled role, not a configured account.
+- Next: run available unit tests and build, then improve public visual design and accessibility while identity/database provisioning remains blocked. No deployment or merge.
