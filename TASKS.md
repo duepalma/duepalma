@@ -27,3 +27,9 @@ Validation: source reviewed; build and browser tests not executed. No production
 - [x] Localized reservation preview with date and 1–10 guests, Palma-local minimum date, accessible live selection summary and responsive controls. Explicitly no real availability, submission, persistence or personal data collection.
 - Read back committed files; six static checks passed (integration, languages, no submission/storage, capacity constant, mobile CSS, timezone). Browser/build not executed. Default party size two is a preview-only choice.
 - Next: design atomic database schema and booking transaction, with tests and no external provisioning; then staff authentication architecture. Keep preview non-bookable until opening rules, persistence, authentication and owner approval are ready.
+
+## Fifth pass — 2026-12-14
+- Drafted private PostgreSQL schema, closed-by-default service dates, ten uniquely numbered seats per date, atomic reserve/cancel functions with per-evening row locks and rollback on insufficient capacity. No customer data fields or public grants. No infrastructure provisioned.
+- Added rollback-only SQL integration test for capacity, failed booking rollback, cancellation and seat reuse. Read back both SQL files. PostgreSQL executable unavailable locally; SQL tests and concurrent-session tests NOT executed.
+- Before production: restrict direct table writes, establish least-privilege server role and authenticated staff authorization, test concurrent requests and retries/idempotency, approve opening rules and privacy/retention. The seat allocation constraint alone does not ensure reservation metadata consistency if privileged writers bypass functions.
+- Next: staff authentication architecture and fail-closed server-side access; keep public preview non-bookable. No deployment or merge.
