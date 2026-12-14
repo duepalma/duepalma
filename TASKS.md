@@ -38,3 +38,8 @@ Validation: source reviewed; build and browser tests not executed. No production
 - Added server-rendered /staff route, fail-closed identity resolver and staff policy, six unit test cases, and security integration checklist. Read back route and policy from GitHub. No provider, customer data or mutation endpoints; all visitors denied by design.
 - Tests authored but not executed in this pass; Next build and browser checks remain outstanding. Staff role is a proposed server-controlled role, not a configured account.
 - Next: run available unit tests and build, then improve public visual design and accessibility while identity/database provisioning remains blocked. No deployment or merge.
+
+## Seventh pass — 2026-12-14
+- Added localized keyboard skip link and focusable main landmark; mobile header now occupies normal document flow to avoid overlapping hero content, with wrapping navigation and 44px language targets.
+- Read back both files: 6/6 static assertions passed. No browser, dependency install, Next build or unit test execution in this pass. Visual behavior still needs real viewport checks.
+- Next: run existing unit tests and production build in an available runtime; check 320px/mobile and keyboard navigation. Replace temporary SVG with approved photography when available. Keep booking preview and staff access fail-closed. No deployment or merge.
