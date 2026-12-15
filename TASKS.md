@@ -89,3 +89,8 @@ Validation: source reviewed; build and browser tests not executed. No production
 - Reviewed project brief, backlog, latest three commits, booking validation, payment policy, extras, table allocation and calendar source. Existing extras preview commits verified.
 - Removed guest names and individual table identifiers from calendar output (ea4d3d7); added four regression tests (77f2a923). Read-back verified; tests not executed in this pass.
 - Calendar remains an isolated serializer, not a deployed feed. Next: execute unit tests, use UTC event timestamps or valid VTIMEZONE, implement revocable token storage and authenticated endpoint only after infrastructure approval. Pending holds, atomic confirmation, persistent phone/extras and concurrent database tests remain open. No design change, deployment or payment.
+
+## 2026-12-15 — calendar timezone correction
+- Reviewed PROJECT, README, backlog, package, latest three commits and reservation/calendar source. Calendar now emits UTC DTSTART with Palma offset, avoiding missing VTIMEZONE (0d9c80f); updated regression tests for winter, summer and invalid dates (efbfcfa). Both files read back exactly.
+- Node 22.16: 13 isolated assertions on reproduced conversion helper passed, including all three arrival slots on winter, summer and both DST transition dates, plus invalid date. Full repository test suite, build, browser and Apple Calendar integration not executed. No new preview.
+- Next: persistent per-evening table allocations and expiring holds; revocable feed endpoint, staff authentication and Stripe test integration remain open. No design change, deployment, external calendar access or payments.
